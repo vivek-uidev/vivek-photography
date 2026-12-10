@@ -18,101 +18,101 @@ window.SITE_DATA = {
   services: [
     {
       id: "portraits",
-      titleLines: ["Portrait &", "Personal Stories"],
+      titleLines: ["Portrait", "Photography"],
       shortTitle: "Portrait Photography",
       description:
-        "Intentional individual, artist, and creative portraits shaped by natural light and quiet direction. Crafted in Kochi studios, heritage spaces, or outdoors for actors, founders, and personal milestones.",
-      scope: "On-location or studio · Curated retouching · High-res delivery",
+        "You don&rsquo;t need to know how to pose&mdash;you just need to show up as yourself. Whether it&rsquo;s for your personal brand, a professional profile, or simply to celebrate who you are right now, I create relaxed, natural portraits that capture your quiet confidence and individuality.",
+      scope: "Personal portraits · Professional profiles · Personal branding",
       enquiryMessage:
-        "Hi Vivek, I'd like to enquire about a Portrait Photography session in Kochi. Could you share your availability?",
+        "Hi Vivek, I'd love to book a Portrait Photography session in Kochi. Could you share your availability?",
       images: [
         {
           src: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=82",
-          alt: "Editorial close-up portrait in natural daylight by Vivek Viswan in Kochi",
+          alt: "Natural light personal portrait photographed by Vivek Viswan in Kochi",
           position: "50% 25%"
         }
       ]
     },
     {
-      id: "weddings",
-      titleLines: ["Wedding &", "Intimate Celebrations"],
-      shortTitle: "Wedding Photography",
+      id: "couples",
+      titleLines: ["Couple", "Photography"],
+      shortTitle: "Couple Photography",
       description:
-        "Unscripted, documentary-led wedding photography across Kerala and destination venues. Focused on honest emotion, ritual nuance, architecture, and timeless frames that age with grace.",
-      scope: "Intimate & multi-day weddings · Couple editorials · Travel-ready",
+        "The best couple photographs aren&rsquo;t stiffly posed&mdash;they&rsquo;re the in-between laughs, quiet glances, and effortless chemistry that make your story yours. From golden-hour outdoor walks in Kochi to intimate creative concepts, let&rsquo;s freeze how this chapter feels.",
+      scope: "Candid outdoor sessions · Creative concepts · Milestones & birthdays",
       enquiryMessage:
-        "Hi Vivek, we are planning our wedding and love your editorial style. Could we discuss dates and coverage?",
+        "Hi Vivek, we'd love to plan a Couple Photoshoot in Kochi. Could we discuss ideas and dates?",
       images: [
         {
           src: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=700&q=82",
-          alt: "Intimate wedding couple photographed in warm natural light in Kerala",
+          alt: "Romantic candid couple photographed in warm natural light in Kerala",
           position: "50% 30%"
         },
         {
           src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=82",
-          alt: "Candid wedding ceremony detail and atmosphere",
+          alt: "Intimate couple moment and celebration detail",
           position: "50% 35%"
         }
       ]
     },
     {
-      id: "commercial",
-      titleLines: ["Brand &", "Product Visuals"],
-      shortTitle: "Brand & Product",
+      id: "boutique-fashion",
+      titleLines: ["Boutique &", "Fashion"],
+      shortTitle: "Boutique & Fashion",
       description:
-        "Tactile, art-directed imagery for fashion labels, hospitality spaces, skincare, and independent brands. Built around texture, form, and clean visual identity for campaigns and digital storefronts.",
-      scope: "Campaigns · Lookbooks · E-commerce & social direction",
+        "Great clothes deserve imagery that makes people stop scrolling and feel the fabric. I partner with boutiques and independent clothing labels in Kochi to craft stylish, story-driven lookbooks and social visuals that bring your collections to life.",
+      scope: "Boutique lookbooks · New collections · Social & storefront visuals",
       enquiryMessage:
-        "Hi Vivek, I'm reaching out regarding Brand & Product photography for our upcoming campaign. Let's connect!",
+        "Hi Vivek, I'm reaching out regarding Boutique & Fashion photography for our upcoming collection. Let's connect!",
       images: [
         {
-          src: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=82",
-          alt: "Minimalist cosmetic product photography highlighting texture and clean shadows",
-          position: "50% 50%"
+          src: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=82",
+          alt: "Stylish boutique and fashion editorial portrait outdoors",
+          position: "50% 20%"
         },
         {
-          src: "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=700&q=82",
-          alt: "Studio skincare and botanical product still life",
-          position: "50% 50%"
+          src: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=82",
+          alt: "Fashion lookbook close-up in soft natural light",
+          position: "50% 25%"
         }
       ]
     },
     {
-      id: "editorial",
-      titleLines: ["Editorial &", "Fashion Commissions"],
-      shortTitle: "Editorial & Fashion",
+      id: "fitness",
+      titleLines: ["Fitness", "Photography"],
+      shortTitle: "Fitness Photography",
       description:
-        "Concept-driven fashion stories and publication features blending contemporary styling with coastal Kerala textures, heritage architecture, and bold visual pacing.",
-      scope: "Creative direction · Styling collaboration · Print & digital",
+        "You&rsquo;ve put in the early mornings, the sweat, and the discipline&mdash;now let&rsquo;s honour the work. Bold, sculptural fitness portraits for athletes, trainers, gym enthusiasts, and fitness creators that showcase your strength, grit, and progress.",
+      scope: "Athletes & trainers · Transformation shoots · Gym & outdoor sessions",
       enquiryMessage:
-        "Hi Vivek, I'd love to collaborate on an Editorial / Fashion shoot. Are you available to discuss the brief?",
+        "Hi Vivek, I'd love to book a Fitness Photography session in Kochi. Are you available to discuss the concept?",
       images: [
         {
-          src: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=82",
-          alt: "Contemporary fashion editorial portrait outdoors",
+          src: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=82",
+          alt: "High-contrast portrait highlighting strength and character",
           position: "50% 20%"
         }
       ]
     },
     {
-      id: "events",
-      titleLines: ["Live Events &", "Cultural Coverage"],
-      shortTitle: "Event Photography",
+      id: "instagram-influencer",
+      titleLines: ["Instagram &", "Influencer"],
+      shortTitle: "Instagram & Influencer",
       description:
-        "Atmospheric documentary coverage for exhibitions, concerts, design gatherings, and private soirées in Kochi and beyond—capturing energy, people, and fleeting moments without intrusion.",
-      scope: "Cultural festivals · Brand launches · Private gatherings",
+        "Your feed is your visual handshake. Built for creators, influencers, and personal brands who want to stand out without feeling overly staged&mdash;cohesive, scroll-stopping photographs that match your real personality and aesthetic.",
+      scope: "Creator shoots · Personal brand feeds · Monthly content sessions",
       enquiryMessage:
-        "Hi Vivek, we're hosting an event and need documentary photography coverage. Could we check your availability?",
+        "Hi Vivek, I'm looking for Instagram & Influencer photography to level up my visual identity. Could we chat?",
       images: [
         {
-          src: "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=82",
-          alt: "Live cultural event lighting and crowd atmosphere",
-          position: "50% 45%"
+          src: "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=82",
+          alt: "Creative lifestyle portrait for Instagram and personal branding",
+          position: "50% 25%"
         },
         {
-          src: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=700&q=82",
-          alt: "Evening celebration and candid guest interaction",
-          position: "50% 40%"
+          src: "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=700&q=82",
+          alt: "Clean editorial portrait for social media and creator profiles",
+          position: "50% 25%"
         }
       ]
     }
