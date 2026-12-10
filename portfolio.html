@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Vivek Viswan | Photography Gallery in Kochi, Kerala</title>
+  <meta name="description" content="Explore the photography portfolio of Vivek Viswan in Kochi, Kerala — featuring portraits, intimate weddings, fashion editorials, brand campaigns, and cultural event coverage." />
+  <link rel="canonical" href="https://vivekviswan.com/portfolio.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Portfolio — Vivek Viswan | Photographer in Kochi" />
+  <meta property="og:description" content="Categorised photography gallery across portraits, weddings, editorial fashion, brand & product, and live events." />
+  <meta property="og:url" content="https://vivekviswan.com/portfolio.html" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Instrument Serif"', 'Georgia', 'serif'],
+            body: ['"Inter"', 'Arial', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ImageGallery",
+    "name": "Vivek Viswan Photography Portfolio",
+    "url": "https://vivekviswan.com/portfolio.html",
+    "author": {
+      "@type": "Person",
+      "name": "Vivek Viswan",
+      "homeLocation": { "@type": "Place", "name": "Kochi, Kerala, India" }
+    }
+  }
+  </script>
+</head>
+<body data-page="portfolio" class="bg-white text-[#171717]">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <!-- Editorial Page Intro -->
+    <section class="pt-14 sm:pt-20 pb-10">
+      <div class="editorial-container">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-end">
+          <div class="md:col-span-7">
+            <h1 class="display-title m-0">
+              Selected Work &amp;<br>Visual Archive
+            </h1>
+          </div>
+          <div class="md:col-span-5">
+            <p class="editorial-copy m-0 max-w-[320px] md:ml-auto">
+              A curated collection of portraits, weddings, brand visuals, and editorial stories photographed across Kochi, Kerala, and destination venues. Select any frame for full-screen view.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal Hairline Category Filter Bar -->
+    <section aria-label="Portfolio Categories" class="pb-10">
+      <div class="editorial-container">
+        <div class="hairline-t hairline-b py-4 flex flex-wrap items-center justify-between gap-4">
+          <div id="portfolio-filter-tabs" class="flex flex-wrap items-center gap-x-6 gap-y-2" role="group" aria-label="Filter photographs by category">
+            <!-- Hydrated via js/main.js -->
+          </div>
+          <span id="portfolio-count" class="editorial-meta uppercase">12 Frames</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photography-First Gallery Grid -->
+    <section aria-label="Photography Gallery">
+      <div class="editorial-container">
+        <div id="portfolio-gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-5 gap-y-12">
+          <!-- Hydrated via js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Enquiry Note -->
+    <section class="pt-20 reveal">
+      <div class="editorial-container hairline-t pt-10 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+        <p class="lead-statement m-0 max-w-[440px]">
+          Have a project, portrait session, or celebration in mind?
+        </p>
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="#" data-wa-link data-wa-message="Hi Vivek, I just explored your portfolio and would love to discuss booking a shoot." class="editorial-link">
+            <span class="link-arrow" aria-hidden="true">&#8627;</span>
+            <span>Enquire on WhatsApp</span>
+          </a>
+          <a href="#" data-ig-link class="editorial-link text-[#555555]">
+            <span>Instagram ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

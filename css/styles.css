@@ -1,0 +1,389 @@
+/* ==========================================================================
+   Vivek Viswan — Editorial Photography Portfolio Stylesheet
+   Monochrome, photography-first editorial aesthetic
+   ========================================================================== */
+
+:root {
+  /* Colours */
+  --color-page: #FFFFFF;
+  --color-ink: #171717;
+  --color-ink-soft: #555555;
+  --color-ink-muted: #777777;
+  --color-line: #D5D5D5;
+  --color-image-neutral: #EAEAE8;
+  --color-black: #000000;
+
+  /* Typography */
+  --font-display: "Instrument Serif", "Bodoni MT", "Didot", Georgia, serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+
+  /* Layout */
+  --content-width: 1000px;
+  --page-gutter: 24px;
+
+  /* Motion */
+  --motion-fast: 160ms;
+  --motion-standard: 280ms;
+  --motion-slow: 600ms;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (max-width: 600px) {
+  :root {
+    --page-gutter: 20px;
+  }
+}
+
+/* Base Reset & Defaults */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--color-page);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-page);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+/* Skip Link for Accessibility */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 16px;
+  z-index: 1000;
+  background: var(--color-black);
+  color: var(--color-page);
+  padding: 8px 14px;
+  font-size: 12px;
+  text-decoration: none;
+  transition: top var(--motion-fast) var(--ease-editorial);
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+/* Focus Visible */
+a:focus-visible,
+button:focus-visible {
+  outline: 1px solid var(--color-black);
+  outline-offset: 4px;
+}
+
+/* Central Editorial Container */
+.editorial-container {
+  width: min(var(--content-width), calc(100% - 2 * var(--page-gutter)));
+  margin-inline: auto;
+}
+
+/* Editorial Typography */
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.display-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2.35rem, 4.2vw, 3.35rem);
+  line-height: 1.06;
+  letter-spacing: -0.015em;
+  color: var(--color-ink);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.85rem, 3vw, 2.45rem);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: var(--color-ink);
+}
+
+.service-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  color: var(--color-ink);
+}
+
+.lead-statement {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.35rem, 2.1vw, 1.75rem);
+  line-height: 1.28;
+  color: var(--color-ink);
+}
+
+.editorial-copy {
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--color-ink-soft);
+}
+
+.editorial-meta {
+  font-family: var(--font-body);
+  font-size: 11px;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-muted);
+}
+
+/* Hairline Dividers */
+.hairline-t {
+  border-top: 1px solid var(--color-line);
+}
+
+.hairline-b {
+  border-bottom: 1px solid var(--color-line);
+}
+
+/* Image Frames — strictly square corners, no shadows */
+.photo-frame {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--color-image-neutral);
+}
+
+.photo-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--motion-slow) var(--ease-editorial), opacity var(--motion-standard) var(--ease-editorial);
+}
+
+.photo-frame-interactive:hover img {
+  transform: scale(1.025);
+}
+
+/* Editorial Links & Minimal CTAs */
+.editorial-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  line-height: 1.3;
+  color: var(--color-black);
+  text-decoration: none;
+  padding-block: 4px;
+  transition: opacity var(--motion-fast) var(--ease-editorial);
+}
+
+.editorial-link:hover {
+  opacity: 0.6;
+}
+
+.editorial-link .link-arrow {
+  display: inline-block;
+  transition: transform var(--motion-fast) var(--ease-editorial);
+}
+
+.editorial-link:hover .link-arrow {
+  transform: translateX(3px);
+}
+
+.editorial-underline {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.editorial-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--motion-standard) var(--ease-editorial);
+}
+
+.editorial-underline:hover::after,
+.editorial-underline[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+
+/* Category Filter Tabs (Portfolio) */
+.filter-tab {
+  background: none;
+  border: none;
+  padding: 6px 0;
+  font-family: var(--font-body);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+  cursor: pointer;
+  position: relative;
+  transition: color var(--motion-fast) var(--ease-editorial);
+}
+
+.filter-tab::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background-color: var(--color-black);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--motion-standard) var(--ease-editorial);
+}
+
+.filter-tab:hover,
+.filter-tab.is-active {
+  color: var(--color-black);
+}
+
+.filter-tab.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Home Horizontal Project Strip / Marquee */
+.ticker-viewport {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.ticker-track {
+  display: flex;
+  gap: 16px;
+  width: max-content;
+  animation: editorial-marquee 52s linear infinite;
+}
+
+.ticker-viewport:hover .ticker-track,
+.ticker-viewport:focus-within .ticker-track {
+  animation-play-state: paused;
+}
+
+@keyframes editorial-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Subtle Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity var(--motion-slow) var(--ease-editorial),
+              transform var(--motion-slow) var(--ease-editorial);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Full-Bleed Hero Overlay Contrast */
+.hero-band-scrim {
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.04) 0%,
+    rgba(0, 0, 0, 0.22) 55%,
+    rgba(0, 0, 0, 0.34) 100%
+  );
+}
+
+/* Lightbox Overlay */
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background-color: rgba(255, 255, 255, 0.97);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 24px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity var(--motion-standard) var(--ease-editorial),
+              visibility var(--motion-standard) var(--ease-editorial);
+}
+
+.lightbox-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.lightbox-img {
+  max-width: 100%;
+  max-height: calc(100vh - 150px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Mobile Menu Drawer */
+.mobile-nav-panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height var(--motion-standard) var(--ease-editorial);
+}
+
+.mobile-nav-panel.is-open {
+  max-height: 320px;
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .ticker-track {
+    animation: none;
+    overflow-x: auto;
+    width: auto;
+    padding-inline: var(--page-gutter);
+  }
+
+  .ticker-viewport {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .photo-frame img,
+  .editorial-link .link-arrow,
+  .lightbox-backdrop {
+    transition: none;
+  }
+}
